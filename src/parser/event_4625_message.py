@@ -82,5 +82,5 @@ def exportar_csv(eventos):
         writer.writeheader()
         writer.writerows(eventos)
 
-    print(f"\n📁 Archivo CSV generado en:\n{salida}")
+    print(f"\nArchivo CSV generado en:\n{salida}")
 
