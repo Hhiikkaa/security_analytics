@@ -1,0 +1,17 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos procesados
+data/processed/*.csv
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+# Proyecto usa solo librerías estándar de Python 3.11
+# No se requieren dependencias externas
